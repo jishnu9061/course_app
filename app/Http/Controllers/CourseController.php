@@ -21,7 +21,6 @@ class CourseController extends Controller
     public function index(): View
     {
         $courses = $this->courseService->getAllCourses();
-
         return view('dashboard.index', compact('courses'));
     }
 }
